@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7f3">
+  <title>Collection — The Art Archive</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body data-page="collection">
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">A<span>.</span></span><span class="brand-name">THE ART<br>ARCHIVE</span></a>
+    <nav aria-label="Main navigation">
+      <a class="active" aria-current="page" href="index.html">Collection</a>
+      <a href="summary.html">Overview</a>
+    </nav>
+    <span class="header-label"><span class="status-dot"></span> PRIVATE COLLECTION</span>
+  </header>
+  <main>
+    <section class="intro wrap">
+      <div>
+        <p class="eyebrow"><span class="short-line"></span> A PERSONAL COLLECTION</p>
+        <h1>Living with <em>art.</em></h1>
+        <p class="intro-copy">A considered collection of works, objects and stories<br class="desktop-break"> gathered over time.</p>
+      </div>
+      <div class="intro-aside"><span>THE COLLECTION</span><strong>01 — 20</strong><span>AN ONGOING ARCHIVE</span></div>
+    </section>
+    <section class="collection-section wrap" aria-labelledby="collection-heading">
+      <div class="section-heading">
+        <div><p class="eyebrow">EXPLORE THE ARCHIVE</p><h2 id="collection-heading">The collection <span class="count" id="total-count"></span></h2></div>
+        <p>Artworks collected, considered, and cared for.</p>
+      </div>
+      <div class="toolbar">
+        <label class="search"><span aria-hidden="true">⌕</span><span class="sr-only">Search by artist or title</span><input id="search" type="search" placeholder="Search artist or artwork..."></label>
+        <div class="filters">
+          <label><span class="sr-only">Filter by location</span><select id="location-filter"><option value="">All locations</option></select></label>
+          <label><span class="sr-only">Filter by condition</span><select id="condition-filter"><option value="">All conditions</option></select></label>
+        </div>
+      </div>
+      <div class="results-line"><p id="results-count" aria-live="polite">Loading collection...</p><span>VIEWING THE ARCHIVE <span aria-hidden="true">↗</span></span></div>
+      <div class="art-grid" id="art-grid"></div>
+      <p class="empty-state" id="empty-state" hidden>No artworks match your search. Try another search or filter.</p>
+      <p class="error-state" id="error-state" role="alert" hidden>Unable to load the collection. Please serve the site through a local web server and try again.</p>
+    </section>
+  </main>
+  <footer class="site-footer wrap"><span>THE ART ARCHIVE <span class="footer-dot">●</span> A PERSONAL COLLECTION</span><span>CURATED WITH CARE &nbsp; © THE ART ARCHIVE</span></footer>
+</body>
+</html>
